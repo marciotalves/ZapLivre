@@ -1,0 +1,5 @@
+{
+  "name": "ZapLivre",
+  "description": "Aplicativo descentralizado de mensagens e redes sociais inspirado no WeChat, usando Matrix, Friendica e Loops.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
